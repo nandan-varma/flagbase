@@ -17,8 +17,8 @@
     "dev": "tsup src/index.ts --format cjs,esm --dts --watch"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "tsup": "^8.5.1",
+    "@types/node": "^26.6.12",
+    "tsup": "^9.0.0",
     "typescript": "^5.9.3"
   },
   "engines": {
